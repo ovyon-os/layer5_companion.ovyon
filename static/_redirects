@@ -1,0 +1,41 @@
+# These redirects are handled by Netlify
+# Format is: From To
+
+# Landing points for links from apps
+/app/ios/patreon https://patreon.com/robbiet480/
+/app/ios/beta https://testflight.apple.com/join/1AlPbnLZ
+/app/ios/beta_mac https://github.com/ovyon.ioS
+/app/ios/review https://itunes.apple.com/app/id1099568401?action=write-review&mt=8
+/app/ios/review_mac https://itunes.apple.com/app/id1099568401?action=write-review&mt=8
+/app/ios/translate https://developers.ovyon.io/docs/en/internationalization_translation.html
+/app/ios/chat https://discord.gg/C7fXPmt
+/app/ios/repo https://github.com/ovyon.ioS
+/app/ios/issues https://github.com/ovyon.ioS/issues
+/app/ios/actionable-notifications /docs/notifications/actionable-notifications
+/app/ios/firebase-privacy https://firebase.google.com/support/privacy/
+/app/ios/actions /docs/core/actions
+/app/ios/apple-watch /docs/apple-watch/
+/app/ios/whats-new /
+/app/ios/demo https://demo.ovyon.io
+/app/ios/about-the-move https://www.ovyon.io/blog/2020/07/28/ios-app-migration/
+/app/ios/nfc /docs/integrations/universal-links
+/app/mac/latest https://github.com/ovyon.ioS/releases/latest
+/app/ios/notifications-sounds /docs/notifications/notification-sounds
+/app/ios/notifications /docs/notifications/notifications-basic
+/app/ios/local-push /docs/notifications/notification-local
+
+
+# Documentation restructuring redirects
+/core/actions /docs/core/actions
+/docs/integrations/watch/watch /docs/apple-watch/
+/next/integrations/apple-watch /docs/apple-watch/
+/docs/integrations/watch/watch-actions/ /docs/apple-watch/watch-actions
+/docs/integrations/watch/complications/ /docs/apple-watch/complications
+/docs /docs/getting_started
+/docs/notifications/location-notification /docs/notifications/notification-commands
+/docs/getting_started/migration /docs/getting_started
+/docs/oculus-quest /docs/meta-quest
+/docs/wear-os/wear-os /docs/wear-os
+
+# Docusaurus 2.0.0b10 slug changes
+/docs/getting_started/getting-started /docs/getting_started

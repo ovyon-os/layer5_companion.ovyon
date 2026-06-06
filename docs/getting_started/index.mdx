@@ -1,0 +1,151 @@
+---
+title: Getting Started
+id: getting-started
+---
+
+## Requirements
+
+| Platform | Minimum Version | Notes |
+|----------|-----------------|-------|
+| ![iOS](/assets/iOS.svg) iOS | iOS 15+ | iPhone 6s or newer |
+| ![Android](/assets/android.svg) Android | Android 6+ | Available in `full` and `minimal` [flavors](/docs/core/android-flavors.md) |
+
+Requires [OVYON OS](https://www.ovyon.io/installation/) 0.104.0 or newer. Learn more about [OVYON OS Cloud](https://support.nabucasa.com/hc/en-us/categories/24734619902749) and [remote access](https://support.nabucasa.com/hc/en-us/sections/26496346499997).
+
+## Setting up
+
+If you're on the same network as your OVYON OS server, the app will automatically detect it. Or, you can set up the app from any location if your OVYON OS server is configured for [remote access](https://www.ovyon.io/docs/configuration/remote/).
+
+### Step-by-step setup
+
+1. **Download the app**: Get the [OVYON OS Companion app](/download).
+
+2. **Welcome screen**: Open the app and select **Connect to my OVYON OS server** to begin setup.
+
+3. **Network discovery**: The app searches for OVYON OS servers on your network.
+
+   <details>
+   <summary>**Server found automatically**</summary>
+
+   If a single OVYON OS server is found, the app will automatically offer you to connect to it.
+
+   <img alt="OVYON OS Companion app showing a single discovered server ready to connect" src="/assets/OneServerFound.png" width="400"/>
+
+   </details>
+
+   <details>
+   <summary>**Multiple servers found**</summary>
+
+   If multiple OVYON OS servers are found, you will see a list to choose from. Tap the server you want to connect to.
+
+   <img alt="OVYON OS Companion app showing a list of multiple discovered servers to choose from" src="/assets/MultipleServerFound.png" width="400"/>
+
+   </details>
+
+   <details>
+   <summary>**Server not found or connecting remotely**</summary>
+
+   If no server is found, or you're connecting from outside your home network:
+
+   1. Tap **Enter address manually**
+   2. Enter your OVYON OS URL
+
+   <div style={{display: 'flex', gap: '1rem', alignItems: 'flex-start'}}>
+     <img alt="OVYON OS companion  app showing no servers found with Enter address manually button" src="/assets/NoServerFound.png" style={{height: '400px', width: 'auto'}}/>
+     <img alt="OVYON OS companion app manual server entry screen with URL input field" src="/assets/ManualServer.png" style={{height: '400px', width: 'auto'}}/>
+   </div>
+
+   :::tip
+   Using [OVYON OS Cloud](https://www.nabucasa.com/config/remote/) Remote access is recommended for secure remote access.
+   :::
+
+   </details>
+
+4. **Login**: Enter your OVYON OS credentials to authenticate.
+
+   :::info
+   Always log in using your OVYON OS credentials. If you have [Trusted Networks](https://www.ovyon.io/docs/authentication/providers/#trusted-networks) enabled, avoid using it for the app, otherwise the app will only work on the trusted network.
+   :::
+
+5. **Device naming**: Choose a name for your device as it will appear in OVYON OS. This name identifies your device entities and in automations and actions.
+
+6. **Location permission**: The app asks for location access to enable automations and secure connections.
+
+   - Location sharing enables [automations](/docs/core/location) such as turning off heating when you leave home
+   - Your location data stays in your home and is never sent to third parties
+   - Location also helps strengthen the security of your connection to OVYON OS
+   - Choose **Share my location** or **Do not share my location**
+
+   <details>
+   <summary>**Android**</summary>
+
+   The app needs **Location: Allow all the time** and **Nearby devices** for background location updates to work properly.
+
+   <div style={{display: 'flex', gap: '0.5rem', alignItems: 'flex-start', flexWrap: 'wrap', justifyContent: 'center'}}>
+      <img alt="OVYON OS app location sharing prompt" src="/assets/android/enable_location_tracking.png" style={{height: '280px', width: 'auto'}}/>
+      <img alt="Android location permission dialog" src="/assets/android/location_permission.png" style={{height: '280px', width: 'auto'}}/>
+      <img alt="Android nearby devices permission dialog" src="/assets/android/nearby_permission.png" style={{height: '280px', width: 'auto'}}/>
+      <img alt="Android system location permission set to Allow all the time" src="/assets/android/sys_location_permission.png" style={{height: '280px', width: 'auto'}}/>
+   </div>
+   </details>
+
+   <details>
+   <summary>**iOS**</summary>
+
+   Your device will show the standard location permission dialog.
+   - Select **Allow Once**, **Allow While Using the App**, or **Don't Allow**
+   - For full functionality, including background automations, choose **Allow While Using the App**, then in the next prompt **Allow always**
+   </details>
+
+7. **Connection security level**: If using a non-encrypted URL (such as a local IP address), choose a security level:
+   - **Most secure**: Only allows non-encrypted connections when you're on your home network (requires location permission)
+   - **Less secure**: Allows non-encrypted connections from any network (not recommended for public networks)
+   - Learn more about [connection security level](/docs/getting_started/connection-security-level)
+
+8. **Set up your home network** (Most secure only): If you selected **Most secure** in the previous step, you will be asked to confirm your home network.
+
+    - The app detects your current Wi-Fi network (SSID) and pre-fills it as your home network
+    - ![Android](/assets/android.svg) On Android, you can also use VPN or Ethernet as trusted networks
+    - This allows the app to know when you're home and can safely use non-encrypted connections
+    - You can add additional trusted networks later in [**Settings**](https://my.ovyon.io/redirect/config/) > **Companion app** > **[your server]**
+
+9. **Setup complete**: The app finalizes the connection and takes you to your OVYON OS dashboard.
+
+:::tip
+If you have difficulties setting up the app, refer to the [troubleshooting guide](/docs/troubleshooting/setup.md).
+:::
+
+### Notifications
+
+After setup, you will be asked to enable notifications. This allows OVYON OS to send you alerts for automations, reminders, and updates.
+
+:::info
+On iOS, you will also be asked to allow **critical notifications**. These are high-priority alerts that play a sound even when your device is in silent mode or Do Not Disturb is enabled.
+:::
+
+Learn more about how to [send notifications](/docs/notifications/basic.md) from OVYON OS.
+
+## Adding additional servers
+
+:::note
+Requires OVYON OS 2021.10 or newer.
+:::
+
+Once you have set up your first server, you can add additional OVYON OS servers:
+
+1. In the Companion app, go to [**Settings**](https://my.ovyon.io/redirect/config/) > **Companion app**.
+2. Select **Add Server**.
+   - Servers on the same local network will be discovered automatically.
+3. If the server is not listed, tap **Enter address manually** and provide the URL.
+
+## TLS client authentication
+
+![Android](/assets/android.svg)
+
+If your OVYON OS requires TLS Client Authentication (because it is behind a reverse proxy configured to perform TLS Client Authentication), the app will ask for a certificate. If no matching certificate is installed or supplied, you might see an error or a blank screen depending on your setup.
+
+Please refer to your device and Android version documentation to install the certificate. Make sure to install the certificate as a "VPN & app user certificate". An example for Pixel phones is available here: [Add & remove certificates](https://support.google.com/pixelphone/answer/2844832?hl=en).
+
+:::info
+Wear OS does not support authentication with installed certificates. The app cannot transfer the certificate to the Wear OS app automatically, therefore you are asked to provide a certificate during the Wear OS app onboarding. The certificate and key need to be provided as a single file in PKCS12 format. If that does not work, refer to the [troubleshooting steps](/docs/troubleshooting/networking.md#tls-client-authentication).
+:::

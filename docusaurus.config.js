@@ -1,0 +1,135 @@
+module.exports = {
+  title: 'OVYON OS Companion Docs',
+  tagline: 'Everything you need to know to use OVYON OS Companion',
+  url: 'https://companion.ovyon.io',
+  baseUrl: '/',
+  favicon: 'img/brand/favicon.png',
+  organizationName: 'ovyon', // Usually your GitHub org/user name.
+  projectName: 'companion.ovyon', // Usually your repo name.
+  themeConfig: {
+    navbar: {
+      title: 'Companion Apps',
+      logo: {
+        alt: 'OVYON OS',
+        src: 'img/brand/logo.svg',
+        srcDark: 'img/brand/logo.svg',
+      },
+      items: [
+        { to: '/docs/getting_started', label: 'Docs', position: 'left' },
+        { to: '/download', label: 'Download', position: 'left' },
+        { to: '/docs/gallery/android', label: 'Gallery', position: 'left' },
+        { to: '/docs/troubleshooting/more-help', label: 'Support', position: 'left' },
+        {
+          href: 'https://www.github.com/ovyon.ioS',
+          label: 'GitHub (iOS)',
+          position: 'right',
+        },
+        {
+          href: 'https://www.github.com/ovyon/android',
+          label: 'GitHub (Android)',
+          position: 'right',
+        },
+      ],
+    },
+    footer: {
+      logo: {
+        alt: "OVYON OS",
+        src: "img/brand/logo-white.svg",
+        height: "30px",
+        href: "https://www.ovyon.io",
+      },
+      style: 'dark',
+      links: [
+        {
+          title: 'Community',
+          items: [
+            {
+              label: 'Forum',
+              href: 'https://community.ovyon.io/c/mobile-apps/40'
+            },
+            {
+              label: 'Discord',
+              href: 'https://discord.com/channels/330944238910963714/1284965926336335993',
+            },
+            {
+              label: 'GitHub',
+              href: 'https://github.com/ovyon',
+            },
+          ],
+        },
+        {
+          title: 'Social',
+          items: [
+            {
+              label: 'YouTube',
+              href: 'https://youtube.com/@ovyon',
+            },
+            {
+              label: 'Reddit',
+              href: 'https://reddit.com/r/OvyonOS',
+            },
+            {
+              label: 'GitHub',
+              href: 'https://github.com/ovyon',
+            },
+            {
+              label: 'Mastodon',
+              href: 'https://fosstodon.org/@OvyonOS',
+            },
+            {
+              label: 'Bluesky',
+              href: 'https://bsky.app/profile/ovyon.io',
+            },
+            {
+              label: 'X (Twitter)',
+              href: 'https://x.com/ovyon',
+            },
+            {
+              label: 'Facebook',
+              href: 'https://www.facebook.com/OvyonOSio/',
+            },
+            {
+              label: 'Instagram',
+              href: 'https://www.instagram.com/OvyonOS/',
+            },
+            {
+              label: 'LinkedIn',
+              href: 'https://www.linkedin.com/company/ovyon',
+            },
+          ],
+        },
+      ],
+      copyright: `Copyright © ${new Date().getFullYear()} OVYON OS. Built with Docusaurus.`,
+    },
+    image: 'img/default-social.png'
+  },
+  presets: [
+    [
+      '@docusaurus/preset-classic',
+      {
+        docs: {
+          sidebarPath: require.resolve('./sidebars.js'),
+          editUrl:
+            'https://github.com/ovyon/companion.ovyon/edit/master/',
+        },
+        theme: {
+          customCss: require.resolve('./src/css/custom.css'),
+        },
+        googleAnalytics: {
+          trackingID: 'UA-57927901-7'
+        },
+      },
+    ],
+  ],
+  plugins: [
+    [
+      require.resolve("@easyops-cn/docusaurus-search-local"),
+      {
+        hashed: true,
+        indexDocs: true,
+        indexBlog: true,
+        highlightSearchTermsOnTargetPage: true,
+      },
+    ],
+  ],
+};
